@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Mehar Roshini! 👋
 
-<!--
-**MeharRoshini/MeharRoshini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | SQL | Excel | Power BI | Python
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about analyzing data, discovering meaningful insights, and solving business problems through data-driven decision-making.
+
+## 👩‍💻 About Me
+
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 📈 Enjoy building interactive dashboards and reports.
+- 💡 Passionate about transforming raw data into actionable insights.
+- 🌱 Continuously learning new tools and analytical techniques.
+
+## 🛠️ Technical Skills
+
+- **Excel:** Pivot Tables, Power Query, Lookup Functions, Dashboards
+- **SQL:** Joins, CTEs, Subqueries, Window Functions
+- **Power BI:** DAX, Data Modeling, Interactive Dashboards
+- **Python:** Pandas, NumPy, Matplotlib
+- **Tableau:** Data Visualization and Dashboards
+
+## 📂 Featured Projects
+
+Projects will be showcased here as I build my portfolio.
+
+- Zomato Restaurant Data Analysis
+- SQL Data Analysis Projects
+- Power BI Dashboard Projects
+- Excel Business Analysis Projects
+- Tableau Visualization Projects
+
+## 🎯 Career Objective
+
+To leverage data analytics skills to solve real-world business problems and support better business decisions.
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/mehar-roshini-k-60655336b/)
+
+---
+
+⭐ Thank you for visiting my profile!
