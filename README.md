@@ -1,6 +1,6 @@
 # Hi, I'm Mehar Roshini! 👋
 
-### Aspiring Data Analyst | SQL | Excel | Power BI | Python
+### Aspiring Data Analyst | SQL | Excel | Power BI | Tableau
 
 Welcome to my GitHub profile! 
 
@@ -18,7 +18,6 @@ I'm passionate about analyzing data, discovering meaningful insights, and solvin
 - **Excel:** Pivot Tables, Power Query, Lookup Functions, Dashboards
 - **SQL:** Joins, CTEs, Subqueries, Window Functions
 - **Power BI:** DAX, Data Modeling, Interactive Dashboards
-- **Python:** Pandas, NumPy, Matplotlib
 - **Tableau:** Data Visualization and Dashboards
 
 ## 📂 Featured Projects
